@@ -1,0 +1,207 @@
+
+TKPROF: Release 21.0.0.0.0 - Development on Mon Dec 7 13:22:09 2026
+
+Copyright (c) 1982, 2021, Oracle and/or its affiliates.  All rights reserved.
+
+Trace file: D:\APP\ORACLE\diag\rdbms\orcl\orcl\trace\orcl_ora_15428_NPC_P6_TXN_A.trc
+Sort options: exeela  fchela  
+********************************************************************************
+count    = number of times OCI procedure was executed
+cpu      = cpu time in seconds executing 
+elapsed  = elapsed time in seconds executing
+disk     = number of physical reads of buffers from disk
+query    = number of buffers gotten for consistent read
+current  = number of buffers gotten in current mode (usually for update)
+rows     = number of rows processed by the fetch or execute call
+********************************************************************************
+
+BEGIN
+  DBMS_SESSION.SESSION_TRACE_ENABLE(waits => TRUE, binds => FALSE);
+END;
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        0      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.01          0          0          0           1
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        1      0.00       0.01          0          0          0           1
+
+Misses in library cache during parse: 0
+Misses in library cache during execute: 1
+Optimizer mode: ALL_ROWS
+Parsing user id: 108  
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  SQL*Net message to client                       1        0.00          0.00
+  SQL*Net message from client                     1        0.00          0.00
+********************************************************************************
+
+SELECT p.park_name,
+       a.visit_year,
+       SUM(a.visitor_count) AS annual_visitors
+  FROM park p
+  JOIN annual_park_visit a ON a.park_id = p.park_id
+ GROUP BY p.park_name, a.visit_year
+ ORDER BY p.park_name, a.visit_year
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.01          0          0          1           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        5      0.00       0.00          0         10          0          60
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        7      0.00       0.01          0         10          1          60
+
+Misses in library cache during parse: 1
+Optimizer mode: ALL_ROWS
+Parsing user id: 108  
+Number of plan statistics captured: 1
+
+Rows (1st) Rows (avg) Rows (max)  Row Source Operation
+---------- ---------- ----------  ---------------------------------------------------
+        60         60         60  SORT GROUP BY (cr=10 pr=0 pw=0 time=4243 us starts=1 cost=5 size=1978 card=43)
+        60         60         60   HASH JOIN  (cr=10 pr=0 pw=0 time=4136 us starts=1 cost=4 size=1978 card=43)
+         3          3          3    VIEW  index$_join$_001 (cr=8 pr=0 pw=0 time=529 us starts=1 cost=2 size=78 card=3)
+         3          3          3     HASH JOIN  (cr=8 pr=0 pw=0 time=526 us starts=1)
+         3          3          3      INDEX FAST FULL SCAN PK_PARK (cr=4 pr=0 pw=0 time=170 us starts=1 cost=1 size=78 card=3)(object id 75771)
+         3          3          3      INDEX FAST FULL SCAN UQ_PARK_PARK_NAME (cr=4 pr=0 pw=0 time=106 us starts=1 cost=1 size=78 card=3)(object id 75772)
+        60         60         60    VIEW  VW_GBC_5 (cr=2 pr=0 pw=0 time=1158 us starts=1 cost=2 size=860 card=43)
+        60         60         60     HASH GROUP BY (cr=2 pr=0 pw=0 time=1153 us starts=1 cost=2 size=516 card=43)
+        60         60         60      TABLE ACCESS BY INDEX ROWID BATCHED ANNUAL_PARK_VISIT (cr=2 pr=0 pw=0 time=350 us starts=1 cost=2 size=720 card=60)
+        60         60         60       INDEX FULL SCAN PK_ANNUAL_PARK_VISIT (cr=1 pr=0 pw=0 time=200 us starts=1 cost=1 size=0 card=60)(object id 75783)
+
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  SQL*Net message to client                       5        0.00          0.00
+  PGA memory operation                            1        0.00          0.00
+  SQL*Net message from client                     5        0.00          0.00
+********************************************************************************
+
+SQL ID: 896y3kr66cfdm Plan Hash: 0
+
+SET TRANSACTION READ ONLY
+
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        2      0.00       0.00          0          0          0           0
+
+Misses in library cache during parse: 1
+Optimizer mode: ALL_ROWS
+Parsing user id: 108  
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  SQL*Net message to client                       1        0.00          0.00
+  SQL*Net message from client                     1        0.00          0.00
+  PGA memory operation                            1        0.00          0.00
+********************************************************************************
+
+SQL ID: 8ggw94h7mvxd7 Plan Hash: 0
+
+COMMIT
+
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        2      0.00       0.00          0          0          0           0
+
+Misses in library cache during parse: 0
+Parsing user id: 108  
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  SQL*Net message to client                       1        0.00          0.00
+  SQL*Net message from client                     1        0.00          0.00
+********************************************************************************
+
+BEGIN
+  DBMS_SESSION.SESSION_TRACE_DISABLE;
+END;
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           1
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        2      0.00       0.00          0          0          0           1
+
+Misses in library cache during parse: 1
+Optimizer mode: ALL_ROWS
+Parsing user id: 108  
+
+
+
+********************************************************************************
+
+OVERALL TOTALS FOR ALL NON-RECURSIVE STATEMENTS
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        4      0.01       0.01          0          0          1           0
+Execute      5      0.00       0.01          0          0          0           2
+Fetch        5      0.00       0.00          0         10          0          60
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total       14      0.01       0.03          0         10          1          62
+
+Misses in library cache during parse: 3
+Misses in library cache during execute: 1
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  SQL*Net message to client                       8        0.00          0.00
+  SQL*Net message from client                     8        0.00          0.00
+  PGA memory operation                            4        0.00          0.00
+
+
+OVERALL TOTALS FOR ALL RECURSIVE STATEMENTS
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse       10      0.00       0.00          0          0          0           0
+Execute     10      0.00       0.01          0          2          3           1
+Fetch        9      0.00       0.00          0         16          0           7
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total       29      0.01       0.02          0         18          3           8
+
+Misses in library cache during parse: 5
+Misses in library cache during execute: 5
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  PGA memory operation                           90        0.00          0.00
+
+    5  user  SQL statements in session.
+    7  internal SQL statements in session.
+   12  SQL statements in session.
+********************************************************************************
+Trace file: D:\APP\ORACLE\diag\rdbms\orcl\orcl\trace\orcl_ora_15428_NPC_P6_TXN_A.trc
+Trace file compatibility: 12.2.0.0
+Sort options: exeela  fchela  
+       1  session in tracefile.
+       5  user  SQL statements in trace file.
+       7  internal SQL statements in trace file.
+      12  SQL statements in trace file.
+      10  unique SQL statements in trace file.
+     301  lines in trace file.
+       0  elapsed seconds in trace file.
+
+

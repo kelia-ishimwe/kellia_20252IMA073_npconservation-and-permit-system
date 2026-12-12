@@ -1,0 +1,102 @@
+=== CONNECTED PDB ===
+
+PDB_NAME                                                                                                                                                                            
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+B_20252IMA073_KELLIA_NPC_DB                                                                                                                                                         
+
+PASS | visitor INSERT on a non-holiday weekend | expected=ALLOWED | actual=ALLOWED                                                                                                  
+PASS | compound trigger allows weekend multi-row INSERT | expected=2 ROWS | actual=2 ROWS                                                                                           
+PASS | policy function identifies a weekday | expected=Y | actual=Y                                                                                                                 
+ERROR MESSAGE | ORA-20601: DML denied for VISITOR: employees may modify records only on weekends that are not public holidays.
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG",  
+line 100
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 87
+ORA-06512: at "KELLIA_ADMIN.TRG_P6_VISITOR_GUARD", line 12
+ORA-04088: error during execution of trigger        
+'KELLIA_ADMIN.TRG_P6_VISITOR_GUARD'                                                                                                                                                 
+PASS | visitor INSERT on weekday | expected=DENIED; CLEAR MESSAGE | actual=DENIED; CLEAR MESSAGE                                                                                    
+ERROR MESSAGE | ORA-20601: DML denied for VISITOR: employees may modify records only on weekends that are not public holidays.
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG",  
+line 100
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 87
+ORA-06512: at "KELLIA_ADMIN.TRG_P6_VISITOR_GUARD", line 12
+ORA-04088: error during execution of trigger        
+'KELLIA_ADMIN.TRG_P6_VISITOR_GUARD'                                                                                                                                                 
+PASS | visitor UPDATE on weekday | expected=DENIED; CLEAR MESSAGE | actual=DENIED; CLEAR MESSAGE                                                                                    
+ERROR MESSAGE | ORA-20601: DML denied for VISITOR: employees may modify records only on weekends that are not public holidays.
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG",  
+line 100
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 87
+ORA-06512: at "KELLIA_ADMIN.TRG_P6_VISITOR_GUARD", line 12
+ORA-04088: error during execution of trigger        
+'KELLIA_ADMIN.TRG_P6_VISITOR_GUARD'                                                                                                                                                 
+PASS | visitor DELETE on weekday | expected=DENIED; CLEAR MESSAGE | actual=DENIED; CLEAR MESSAGE                                                                                    
+ERROR MESSAGE | ORA-20601: DML denied for PERMIT: employees may modify records only on weekends that are not public holidays.
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG",   
+line 100
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 87
+ORA-06512: at "KELLIA_ADMIN.TRG_P6_PERMIT_GUARD", line 12
+ORA-04088: error during execution of trigger         
+'KELLIA_ADMIN.TRG_P6_PERMIT_GUARD'                                                                                                                                                  
+PASS | permit UPDATE on weekday | expected=DENIED; CLEAR MESSAGE | actual=DENIED; CLEAR MESSAGE                                                                                     
+ERROR MESSAGE | ORA-20601: DML denied for PAYMENT: employees may modify records only on weekends that are not public holidays.
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG",  
+line 100
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 87
+ORA-06512: at "KELLIA_ADMIN.TRG_P6_PAYMENT_GUARD", line 12
+ORA-04088: error during execution of trigger        
+'KELLIA_ADMIN.TRG_P6_PAYMENT_GUARD'                                                                                                                                                 
+PASS | payment UPDATE on weekday | expected=DENIED; CLEAR MESSAGE | actual=DENIED; CLEAR MESSAGE                                                                                    
+ERROR MESSAGE | ORA-20601: DML denied for PARK_ENTRY: employees may modify records only on weekends that are not public holidays.
+ORA-06512: at                                     
+"KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 100
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 87
+ORA-06512: at "KELLIA_ADMIN.TRG_P6_PARK_ENTRY_GUARD", line 12
+ORA-04088: 
+error during execution of trigger 'KELLIA_ADMIN.TRG_P6_PARK_ENTRY_GUARD'                                                                                                            
+PASS | park_entry UPDATE on weekday | expected=DENIED; CLEAR MESSAGE | actual=DENIED; CLEAR MESSAGE                                                                                 
+ERROR MESSAGE | ORA-20601: DML denied for CONSERVATION_INCIDENT: employees may modify records only on weekends that are not public holidays.
+ORA-06512: at                          
+"KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 100
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 87
+ORA-06512: at "KELLIA_ADMIN.TRG_P6_INCIDENT_GUARD", line 12
+ORA-04088:   
+error during execution of trigger 'KELLIA_ADMIN.TRG_P6_INCIDENT_GUARD'                                                                                                              
+PASS | conservation_incident UPDATE on weekday | expected=DENIED; CLEAR MESSAGE | actual=DENIED; CLEAR MESSAGE                                                                      
+ERROR MESSAGE | ORA-20601: DML denied for CONSERVATION_OBSERVATION: employees may modify records only on weekends that are not public holidays.
+ORA-06512: at                       
+"KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 100
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 87
+ORA-06512: at "KELLIA_ADMIN.TRG_P6_OBSERVATION_GUARD", line 12
+ORA-04088:
+error during execution of trigger 'KELLIA_ADMIN.TRG_P6_OBSERVATION_GUARD'                                                                                                           
+PASS | conservation_observation UPDATE on weekday | expected=DENIED; CLEAR MESSAGE | actual=DENIED; CLEAR MESSAGE                                                                   
+ERROR MESSAGE | ORA-20601: DML denied for PERMIT_APPLICATION: employees may modify records only on weekends that are not public holidays.
+ORA-06512: at                             
+"KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 100
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 87
+ORA-06512: at "KELLIA_ADMIN.TRG_P6_APPLICATION_GUARD", line 15
+ORA-04088:
+error during execution of trigger 'KELLIA_ADMIN.TRG_P6_APPLICATION_GUARD'                                                                                                           
+PASS | compound trigger blocks weekday INSERT | expected=DENIED; CLEAR MESSAGE | actual=DENIED; CLEAR MESSAGE                                                                       
+PASS | denied UPDATE and DELETE leave fixture unchanged | expected=1 | actual=1                                                                                                     
+PASS | policy function identifies a stored holiday | expected=Y | actual=Y                                                                                                          
+ERROR MESSAGE | ORA-20601: DML denied for VISITOR: employees may modify records only on weekends that are not public holidays.
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG",  
+line 100
+ORA-06512: at "KELLIA_ADMIN.NPC_PHASE6_POLICY_PKG", line 87
+ORA-06512: at "KELLIA_ADMIN.TRG_P6_VISITOR_GUARD", line 12
+ORA-04088: error during execution of trigger        
+'KELLIA_ADMIN.TRG_P6_VISITOR_GUARD'                                                                                                                                                 
+PASS | visitor INSERT on stored holiday | expected=DENIED; CLEAR MESSAGE | actual=DENIED; CLEAR MESSAGE                                                                             
+PASS | SQL injection payload remains a bound value | expected=0 | actual=0                                                                                                          
+PASS | audit log records each protected DML attempt for this user | expected=13|10|3 | actual=13|10|3                                                                               
+PASS | compound trigger audits affected row count | expected=1 | actual=1                                                                                                           
+TEST_RUN_ID=P6-0E2C05F7A7194DF3B9C96E4E89421844                                                                                                                                     
+=== PHASE VI POLICY TEST SUMMARY ===                                                                                                                                                
+TEST_CASES=18                                                                                                                                                                       
+FAILURES=0                                                                                                                                                                          
+ROLLBACK=PASS; test fixtures removed; autonomous audit rows retained.                                                                                                               
+
+PL/SQL procedure successfully completed.
+

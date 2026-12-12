@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Phase I - Business Process Explanation</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font-family:Segoe UI,Arial,sans-serif;font-size:10pt;line-height:1.4;color:#1a1a1a}
+h1{font-size:17pt;margin:0 0 2px;color:#1f5f45}
+h2{font-size:12.5pt;color:#1f5f45;border-bottom:1px solid #9bb8aa;padding-bottom:2px;margin-top:16px;break-after:avoid}
+.sub{font-size:11pt;margin:0}
+table{border-collapse:collapse;width:100%;font-size:8.8pt;margin:6px 0}
+th,td{border:1px solid #9aa9a1;padding:3px 5px;vertical-align:top}
+th{background:#e1eee7;text-align:left}
+tr{break-inside:avoid}
+.onepage{break-before:page}
+p{margin:5px 0}
+.small{font-size:8.5pt;color:#444}
+</style></head><body>
+<h1>NATIONAL PARKS CONSERVATION AND PERMIT SYSTEM</h1>
+<p class="sub"><b>PHASE I</b> &mdash; Business Process Modeling &amp; Supporting Explanation</p>
+<p class="sub"><b>Business Process:</b> Visitor Permit Application, Approval and Park Entry</p>
+<p class="small">Student: ISHIMWE HAKORIMANA Kellia &middot; ID: 20252IMA073 &middot; Group: B &middot; Project: National Parks Conservation and Permit System (NPC)</p>
+
+<h2>1. Business Process Definition</h2>
+<p><b>Selected Process:</b> Visitor Permit Application, Approval and Park Entry.</p>
+<p><b>Purpose:</b> To manage the end-to-end digital lifecycle of visitor park permit requests &mdash; from registration, park/date selection, automated capacity and conservation restriction validation, exceptional officer review, online payment processing, and e-permit issuance through to physical gate verification by park rangers.</p>
+<p><b>Objectives &amp; Expected Outcome:</b> Enforce park carrying capacities and conservation restrictions before issuing permits; provide structured review workflows for exceptional conservation requests; ensure permits are only generated upon confirmed payment; and guarantee authentic entry validation at park gates.</p>
+<p><b>Problem Addressed:</b> Eliminates uncoordinated manual permit approvals, prevents exceeding daily ecological capacities or entering restricted zones, prevents unverified/unpaid permit issuance, and stops unauthorized gate entries.</p>
+<p><b>Organizational Importance:</b> Protects sensitive park ecosystems through strict pre-entry checks while maintaining transparent financial accountability, automated visitor notifications, and accurate visitor entry logs for park management.</p>
+
+<h2>2. Actors and Responsibilities (Swimlanes)</h2>
+<table><tr><th style="width:24%">Actor / Swimlane</th><th style="width:20%">Category</th><th>Responsibilities</th></tr>
+<tr><td>Visitor</td><td>External Stakeholder</td><td>Initiates the process by registering/logging in, selecting a park and visiting date, entering visitor details, and submitting the permit request (or choosing another date/park if unavailable).</td></tr>
+<tr><td>National Park Management System</td><td>Automated Core System</td><td>Retrieves park information, checks park capacity and existing permits, validates conservation restrictions, routes availability/exception decisions, and saves new permit applications.</td></tr>
+<tr><td>Park Manager / Conservation Officer</td><td>Internal Department / Officers</td><td>Reviews exceptional conservation requests, retrieves and reviews saved applications, confirms applicable conservation restrictions, and approves or rejects applications.</td></tr>
+<tr><td>Finance / Payment Gateway</td><td>External System / Financial Unit</td><td>Requests permit payment upon application approval, processes the payment transaction, and returns the payment settlement result.</td></tr>
+<tr><td>Notification Service</td><td>Automated Messaging System</td><td>Notifies visitors of unavailability/rejection or failed payment retry options; upon successful payment, records payment, generates the e-permit, and sends it to the visitor.</td></tr>
+<tr><td>Park Ranger</td><td>Internal Field Operations</td><td>Verifies permit validity upon visitor arrival at the park gate, refers invalid permit holders to the park office, or allows entry and records visitor entry.</td></tr></table>
+
+<h2>3. Business Process Model Overview (Events, Gateways &amp; Paths)</h2>
+<p><b>1. Initiation &amp; Automated Validation:</b> Starts when a Visitor wants to visit a park, registers/logs in, selects a park and visiting date, and enters visitor details to submit a request. The National Park Management System retrieves park information, checks park capacity against existing permits, and consults active conservation restrictions.</p>
+<p><b>2. Gateway 1 &mdash; Available and permitted?:</b> If NO, the Notification Service informs the visitor of unavailability/rejection, ending at &lsquo;END: Choose another date / park&rsquo;. If YES, the system saves the permit application (Create); an ecological exception is routed to officer review.</p>
+<p><b>3. Officer Review &amp; Gateway 2 &mdash; Approved?:</b> The Park Manager / Conservation Officer retrieves the saved application, confirms the applicable restrictions and exceptional review findings, then approves or rejects it (Update). If NO, the process terminates at &lsquo;END: Application rejected&rsquo;. If YES, it triggers the payment request.</p>
+<p><b>4. Payment Processing &amp; Gateway 3 &mdash; Payment successful?:</b> The Finance / Payment Gateway requests permit payment and processes the transaction. If NO, the Notification Service notifies the visitor of the failed payment / retry option (ending at &lsquo;END / RETRY: Payment not completed&rsquo;); the visitor may retry within the permitted window and no permit is issued until payment confirmation is received. If YES, the Notification Service records the payment, generates the e-permit and sends it to the visitor.</p>
+<p><b>5. Gate Verification &amp; Gateway 4 &mdash; Permit valid?:</b> The Park Ranger verifies the permit at the gate. If NO, the process terminates at &lsquo;END: Refer to park office&rsquo;. If YES, the ranger allows entry and records the visitor entry, completing the workflow at &lsquo;END&rsquo;.</p>
+
+<h2>4. Data-Generating Activities (CRUD &amp; Retention Matrix)</h2>
+<table><tr><th>Activity / Rule</th><th>Data Operation</th><th>Actor / System</th><th>Information Created, Retrieved, Updated, or Archived</th></tr>
+<tr><td>Retrieve park information</td><td>Retrieve (R)</td><td>National Park Management System</td><td>Fetches park profile, zones, operating rules, and base permit requirements.</td></tr>
+<tr><td>Check park capacity and existing permits</td><td>Retrieve (R)</td><td>National Park Management System</td><td>Reads daily visitor carrying capacity and counts existing booked permits for the requested date.</td></tr>
+<tr><td>Check conservation restrictions</td><td>Retrieve (R)</td><td>National Park Management System</td><td>Consults active ecological, seasonal, or protected-area restrictions for the selected park.</td></tr>
+<tr><td>Save permit application</td><td>Create (C)</td><td>National Park Management System</td><td>Creates a new permit application record containing visitor details, selected park, and visit date.</td></tr>
+<tr><td>Retrieve and review application</td><td>Retrieve (R)</td><td>Park Manager / Conservation Officer</td><td>Retrieves submitted application details alongside restriction findings for officer evaluation.</td></tr>
+<tr><td>Approve / reject application</td><td>Update (U)</td><td>Park Manager / Conservation Officer</td><td>Updates application status to APPROVED or REJECTED along with officer review remarks.</td></tr>
+<tr><td>Record payment, generate permit, send e-permit</td><td>Create / Update (C/U, C)</td><td>Notification Service / System</td><td>Records confirmed payment transaction (C/U) and creates the official digital e-permit record (C).</td></tr>
+<tr><td>Verify permit validity</td><td>Retrieve (R)</td><td>Park Ranger</td><td>Retrieves permit status, validity window, and visitor identity at the park gate.</td></tr>
+<tr><td>Allow entry and record visitor entry</td><td>Create (C)</td><td>Park Ranger</td><td>Creates a park entry log record confirming visitor check-in timestamp and gate admission.</td></tr>
+<tr><td>Data Retention Policy (Archive)</td><td>Delete / Archive (D)</td><td>System Administration / Policy</td><td>Archives expired applications and historical permit records per park authority retention policy without permanently deleting financial or audit records.</td></tr></table>
+
+<h2 class="onepage">5. One-Page Process Explanation</h2>
+<p><b>How the Process Begins and Progresses:</b> The Visitor Permit Application, Approval and Park Entry process begins in the Visitor swimlane when a prospective visitor decides to visit a national park, registers or logs into the platform, selects the target park and desired visiting date, and enters their personal details to submit a permit request. Upon submission, the National Park Management System automatically retrieves park information, checks available park capacity against existing permits, and evaluates active conservation restrictions. If the park is full or restricted, the Notification Service informs the visitor of unavailability so they can choose another date or park. If capacity and conservation rules are satisfied, the system saves the new permit application; if an ecological exception applies, the request is routed to the Park Manager / Conservation Officer for exceptional review.</p>
+<p><b>Actor Responsibilities and Decision Making:</b> Governance and verification are distributed across six specialized swimlanes. The National Park Management System enforces automated pre-screening rules, while the Park Manager / Conservation Officer exercises human oversight, retrieving saved applications, confirming applicable conservation restrictions, and updating the application decision to approved or rejected. Rejected applications terminate immediately. Approved applications transition to the Finance / Payment Gateway, which requests and processes the permit fee. A payment decision gateway ensures that failed transactions trigger a retry notification without generating a permit, whereas successful payments instruct the Notification Service to record the payment, generate the official e-permit, and deliver it to the visitor. Finally, at the park gate, the Park Ranger verifies permit validity, referring invalid cases to the park office while admitting valid visitors and recording their entry.</p>
+<p><b>Information Flow and Management Decision-Making:</b> Structured sequence flows and dashed information flows connect every operational stage, from initial visitor inputs and restriction findings to payment confirmations and gate check-in logs. In accordance with the park authority's data retention policy, expired applications and historical permit records are systematically archived while preserving financial and audit records. Together, these data-touching activities give park leadership real-time visibility into visitor demand, capacity utilization, conservation compliance, revenue collection, and actual gate attendance, supporting informed decisions on ecological protection, ranger staffing, and sustainable park management.</p>
+
+<h2>6. Modeling Tool &amp; Repository Submission Details</h2>
+<table>
+<tr><th style="width:26%">Modeling Tool Used</th><td>diagrams.net (draw.io) &mdash; https://app.diagrams.net/</td></tr>
+<tr><th>Published Diagram Link</th><td><a href="@@LINK@@">Open the published diagram (anyone with the link can view)</a><br><span class="small">The full link is also given in README.md, section &ldquo;Phase I &ndash; Business Process Modeling&rdquo;.</span></td></tr>
+<tr><th>Repository Paths</th><td>docs/business_process/business_process_diagram.pdf &amp; docs/business_process/business_process_explanation.pdf (diagram source: business_process_diagram.drawio)</td></tr>
+</table>
+</body></html>

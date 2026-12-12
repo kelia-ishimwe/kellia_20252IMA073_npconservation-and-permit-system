@@ -1,0 +1,35 @@
+=== CONNECTED PDB ===
+
+PDB_NAME                                                                                                                                                                            
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+B_20252IMA073_KELLIA_NPC_DB                                                                                                                                                         
+
+=== PHASE VI OBJECT STATUS ===
+
+OBJECT_NAME                                                                                                                      OBJECT_TYPE             STATUS                     
+-------------------------------------------------------------------------------------------------------------------------------- ----------------------- -------                    
+FN_PHASE6_RESTRICTED_DAY                                                                                                         FUNCTION                VALID                      
+NPC_PHASE6_POLICY_PKG                                                                                                            PACKAGE                 VALID                      
+NPC_PHASE6_POLICY_PKG                                                                                                            PACKAGE BODY            VALID                      
+HOLIDAYS                                                                                                                         TABLE                   VALID                      
+NPC_PHASE6_AUDIT_LOG                                                                                                             TABLE                   VALID                      
+TRG_P6_APPLICATION_GUARD                                                                                                         TRIGGER                 VALID                      
+TRG_P6_INCIDENT_GUARD                                                                                                            TRIGGER                 VALID                      
+TRG_P6_OBSERVATION_GUARD                                                                                                         TRIGGER                 VALID                      
+TRG_P6_PARK_ENTRY_GUARD                                                                                                          TRIGGER                 VALID                      
+TRG_P6_PAYMENT_GUARD                                                                                                             TRIGGER                 VALID                      
+TRG_P6_PERMIT_GUARD                                                                                                              TRIGGER                 VALID                      
+TRG_P6_VISITOR_GUARD                                                                                                             TRIGGER                 VALID                      
+
+12 rows selected.
+
+=== PHASE VI COMPILATION ERRORS ===
+
+no rows selected
+
+VALID_PHASE6_OBJECTS=12 (expected 12)                                                                                                                                               
+PHASE6_COMPILE_ERRORS=0 (expected 0)                                                                                                                                                
+PHASE VI COMPILE CHECK: PASS                                                                                                                                                        
+
+PL/SQL procedure successfully completed.
+

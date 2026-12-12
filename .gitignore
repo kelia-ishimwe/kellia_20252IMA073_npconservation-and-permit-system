@@ -1,0 +1,6 @@
+# Not part of the submission
+docs/presentation/submission_email_draft.txt
+*.trc
+*.log.tmp
+
+screenshots/em-cert/

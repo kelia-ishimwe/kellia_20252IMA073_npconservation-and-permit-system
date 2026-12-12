@@ -1,0 +1,257 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Visitor Permit Application, Approval and Park Entry" id="HIUBtqSUUj4ynyg5W3WH">
+    <mxGraphModel dx="3225" dy="4234" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=10;align=center;" value="&lt;b&gt;DATA RETENTION:&lt;/b&gt; Archive expired applications and historical permit records according to the park authority&#39;s retention policy (Archive/D). Do not permanently delete financial or audit records without authorization." vertex="1">
+          <mxGeometry height="50" width="660" x="130" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;fontSize=10;align=left;spacingLeft=10;" value="&lt;b&gt;DATA OPERATION LEGEND&lt;/b&gt;&lt;br&gt;&lt;font color=&#39;#2E7D32&#39;&gt;C - Create&lt;/font&gt; | &lt;font color=&#39;#1565C0&#39;&gt;R - Retrieve&lt;/font&gt; | &lt;font color=&#39;#EF6C00&#39;&gt;U - Update&lt;/font&gt; | &lt;font color=&#39;#C62828&#39;&gt;D - Delete / Archive&lt;/font&gt;&lt;br&gt;Solid arrows = sequence flow. Dashed arrows = information / notification flow. Gateways show alternative paths." vertex="1">
+          <mxGeometry height="50" width="840" x="800" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-3" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=35;fillColor=#FFFFFF;strokeColor=#333333;fontStyle=1;fontSize=11;" value="VISITOR" vertex="1">
+          <mxGeometry height="110" width="2310" x="30" y="20" as="geometry">
+            <mxRectangle height="70" width="40" x="30" y="20" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-4" parent="Ndn4Qcxxdy1eWa-LXnxI-3" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=9;fontStyle=1;" value="START&#xa;Visitor wants to&#xa;visit a park" vertex="1">
+          <mxGeometry height="65" width="65" x="65" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-5" parent="Ndn4Qcxxdy1eWa-LXnxI-3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=10;" value="Register / log in" vertex="1">
+          <mxGeometry height="50" width="110" x="165" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-6" parent="Ndn4Qcxxdy1eWa-LXnxI-3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=10;" value="Select park and&#xa;visiting date" vertex="1">
+          <mxGeometry height="50" width="115" x="305" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-7" parent="Ndn4Qcxxdy1eWa-LXnxI-3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=10;" value="Enter visitor details&#xa;and submit request" vertex="1">
+          <mxGeometry height="50" width="125" x="570" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-9" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=35;fillColor=#FFFFFF;strokeColor=#333333;fontStyle=1;fontSize=10;" value="NATIONAL PARK&#xa;MANAGEMENT&#xa;SYSTEM" vertex="1">
+          <mxGeometry height="120" width="2310" x="30" y="130" as="geometry">
+            <mxRectangle height="110" width="60" x="30" y="130" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-10" parent="Ndn4Qcxxdy1eWa-LXnxI-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=10;" value="Retrieve park information&#xa;[R]" vertex="1">
+          <mxGeometry height="50" width="125" x="570" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-11" parent="Ndn4Qcxxdy1eWa-LXnxI-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=10;" value="Check park capacity&#xa;and existing permits (R)" vertex="1">
+          <mxGeometry height="50" width="130" x="715" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-12" parent="Ndn4Qcxxdy1eWa-LXnxI-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=10;" value="Check conservation&#xa;restrictions (R)" vertex="1">
+          <mxGeometry height="50" width="125" x="865" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-13" parent="Ndn4Qcxxdy1eWa-LXnxI-9" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;fontSize=9;fontStyle=1;" value="Available and&#xa;permitted?" vertex="1">
+          <mxGeometry height="70" width="75" x="1010" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-14" parent="Ndn4Qcxxdy1eWa-LXnxI-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=10;" value="Save permit application&#xa;[C]" vertex="1">
+          <mxGeometry height="45" width="130" x="1130" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-15" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=35;fillColor=#FFFFFF;strokeColor=#333333;fontStyle=1;fontSize=9;" value="PARK MANAGER / CONSERVATION&#xa;OFFICER" vertex="1">
+          <mxGeometry height="190" width="2310" x="30" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-17" parent="Ndn4Qcxxdy1eWa-LXnxI-15" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=10;" value="Review exceptional&#xa;conservation requests" vertex="1">
+          <mxGeometry height="48" width="125" x="1195" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-18" parent="Ndn4Qcxxdy1eWa-LXnxI-15" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=10;" value="Retrieve and review&#xa;application (R)" vertex="1">
+          <mxGeometry height="50" width="125" x="1280" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-19" parent="Ndn4Qcxxdy1eWa-LXnxI-15" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;fontSize=10;" value="Approve / reject&#xa;application (U)" vertex="1">
+          <mxGeometry height="50" width="120" x="1445" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-20" parent="Ndn4Qcxxdy1eWa-LXnxI-15" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=10;" value="Confirm applicable&#xa;restrictions" vertex="1">
+          <mxGeometry height="48" width="120" x="1445" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-21" parent="Ndn4Qcxxdy1eWa-LXnxI-15" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;fontSize=9;fontStyle=1;" value="Approved?" vertex="1">
+          <mxGeometry height="65" width="70" x="1595" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-22" parent="Ndn4Qcxxdy1eWa-LXnxI-15" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;fontSize=9;fontStyle=1;" value="END&#xa;Application&#xa;rejected" vertex="1">
+          <mxGeometry height="62" width="62" x="1685" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-23" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=35;fillColor=#FFFFFF;strokeColor=#333333;fontStyle=1;fontSize=10;" value="FINANCE / PAYMENT&#xa;GATEWAY" vertex="1">
+          <mxGeometry height="150" width="2310" x="30" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-24" parent="Ndn4Qcxxdy1eWa-LXnxI-23" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=10;" value="Request permit&#xa;payment" vertex="1">
+          <mxGeometry height="48" width="110" x="1720" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-25" parent="Ndn4Qcxxdy1eWa-LXnxI-23" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=10;" value="Process payment and&#xa;return result" vertex="1">
+          <mxGeometry height="48" width="120" x="1860" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-26" parent="Ndn4Qcxxdy1eWa-LXnxI-23" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;fontSize=9;fontStyle=1;" value="Payment&#xa;successful?" vertex="1">
+          <mxGeometry height="65" width="75" x="1995" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-27" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=35;fillColor=#FFFFFF;strokeColor=#333333;fontStyle=1;fontSize=10;" value="NOTIFICATION SERVICE" vertex="1">
+          <mxGeometry height="145" width="2310" x="30" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-8" parent="Ndn4Qcxxdy1eWa-LXnxI-27" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;fontSize=9;fontStyle=1;" value="END&#xa;Choose another date&#xa;/ park" vertex="1">
+          <mxGeometry height="72" width="72" x="1300" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-28" parent="Ndn4Qcxxdy1eWa-LXnxI-27" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=10;" value="Notify visitor of&#xa;unavailability / rejection" vertex="1">
+          <mxGeometry height="50" width="130" x="1130" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-29" parent="Ndn4Qcxxdy1eWa-LXnxI-27" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=9;align=left;spacingLeft=8;" value="If payment fails, the visitor may retry within the permitted application window.&#xa;Do not issue the permit until payment confirmation is received." vertex="1">
+          <mxGeometry height="50" width="385" x="1440" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-30" parent="Ndn4Qcxxdy1eWa-LXnxI-27" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=10;" value="Notify visitor of failed&#xa;payment / retry option" vertex="1">
+          <mxGeometry height="48" width="125" x="1845" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-31" parent="Ndn4Qcxxdy1eWa-LXnxI-27" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;fontSize=8;fontStyle=1;" value="END / RETRY&#xa;Payment not&#xa;completed" vertex="1">
+          <mxGeometry height="62" width="62" x="2005" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-32" parent="Ndn4Qcxxdy1eWa-LXnxI-27" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=10;" value="Record payment (C/U),&#xa;generate permit (C),&#xa;send e-permit" vertex="1">
+          <mxGeometry height="60" width="130" x="2080" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-33" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=35;fillColor=#FFFFFF;strokeColor=#333333;fontStyle=1;fontSize=10;" value="PARK RANGER" vertex="1">
+          <mxGeometry height="140" width="2310" x="30" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-34" parent="Ndn4Qcxxdy1eWa-LXnxI-33" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=10;" value="Verify permit validity&#xa;(R)" vertex="1">
+          <mxGeometry height="45" width="120" x="1645" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-35" parent="Ndn4Qcxxdy1eWa-LXnxI-33" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;fontSize=9;fontStyle=1;" value="Permit valid?" vertex="1">
+          <mxGeometry height="60" width="70" x="1785" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-36" parent="Ndn4Qcxxdy1eWa-LXnxI-33" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;fontSize=8;fontStyle=1;" value="END&#xa;Refer to park&#xa;office" vertex="1">
+          <mxGeometry height="60" width="60" x="1940" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-37" parent="Ndn4Qcxxdy1eWa-LXnxI-33" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=10;" value="Allow entry and record&#xa;visitor entry (C)" vertex="1">
+          <mxGeometry height="48" width="130" x="2080" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-38" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;fontSize=10;fontStyle=1;" value="END" vertex="1">
+          <mxGeometry height="50" width="50" x="2262" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-39" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-40" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-41" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-42" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-43" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-44" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-45" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-46" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=9;fontStyle=1;" target="Ndn4Qcxxdy1eWa-LXnxI-14" value="YES">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-47" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=9;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ndn4Qcxxdy1eWa-LXnxI-28" value="NO">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1077" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-48" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ndn4Qcxxdy1eWa-LXnxI-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-49" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=9;" target="Ndn4Qcxxdy1eWa-LXnxI-17" value="Exception / review">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1115" y="190" />
+              <mxPoint x="1115" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-50" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1370" y="168" />
+              <mxPoint x="1370" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-51" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;strokeColor=#666666;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-52" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-53" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;strokeColor=#666666;strokeWidth=1.2;fontSize=8;" target="Ndn4Qcxxdy1eWa-LXnxI-18" value="Restriction findings">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1372" y="402" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-54" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-55" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=9;fontStyle=1;" target="Ndn4Qcxxdy1eWa-LXnxI-22" value="NO">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-56" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=9;fontStyle=1;" target="Ndn4Qcxxdy1eWa-LXnxI-24" value="YES">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1765" y="357" />
+              <mxPoint x="1765" y="495" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-57" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-58" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-59" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=9;fontStyle=1;" target="Ndn4Qcxxdy1eWa-LXnxI-30" value="NO">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1937" y="537" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-60" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-61" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=9;fontStyle=1;" target="Ndn4Qcxxdy1eWa-LXnxI-32" value="YES">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2175" y="537" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-62" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-34">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1735" y="685" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-63" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-64" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=9;fontStyle=1;" target="Ndn4Qcxxdy1eWa-LXnxI-36" value="NO">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1920" y="800" />
+              <mxPoint x="1920" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-65" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=9;fontStyle=1;" target="Ndn4Qcxxdy1eWa-LXnxI-37" value="YES">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2050" y="800" />
+              <mxPoint x="2050" y="844" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-66" edge="1" parent="1" source="Ndn4Qcxxdy1eWa-LXnxI-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.2;" target="Ndn4Qcxxdy1eWa-LXnxI-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ndn4Qcxxdy1eWa-LXnxI-67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#333333;fontSize=14;align=left;spacingLeft=15;" value="&lt;b&gt;NATIONAL PARKS CONSERVATION AND PERMIT SYSTEM&lt;/b&gt;&lt;br&gt;Business Process: Visitor Permit Application, Approval and Park Entry" vertex="1">
+          <mxGeometry height="55" width="520" x="705" y="-70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

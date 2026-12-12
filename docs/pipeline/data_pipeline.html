@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>NPC data pipeline - ISHIMWE HAKORIMANA Kellia 20252IMA073</title>
+<style>
+  body{margin:0;background:#fff;font-family:Segoe UI,Arial,sans-serif;color:#1b2a2f}
+  .wrap{width:1800px;padding:28px 36px 24px}
+  h1{margin:0 0 4px;font-size:30px}
+  .sub{margin:0 0 22px;color:#51656b;font-size:16px}
+  .row{display:flex;align-items:stretch;gap:0;margin-bottom:26px}
+  .box{flex:1;border:2px solid #1f6f78;border-radius:10px;padding:12px 14px;background:#f1f8f8;min-height:190px}
+  .box h3{margin:0 0 6px;font-size:17px;color:#0d4b52}
+  .box .ph{display:inline-block;font-size:12px;background:#1f6f78;color:#fff;border-radius:10px;padding:1px 9px;margin-bottom:6px}
+  .box ul{margin:4px 0 0 16px;padding:0;font-size:13.5px;line-height:1.35}
+  .arrow{width:34px;display:flex;align-items:center;justify-content:center;font-size:30px;color:#1f6f78}
+  .sec{border-color:#b3442f;background:#fbf1ee}.sec h3{color:#8a2d1b}.sec .ph{background:#b3442f}
+  .inn{border-color:#6a4fb3;background:#f3f0fb}.inn h3{color:#45328a}.inn .ph{background:#6a4fb3}
+  .out{border-color:#2f8f4e;background:#eef8f1}.out h3{color:#1d6b37}.out .ph{background:#2f8f4e}
+  .down{text-align:center;font-size:26px;color:#1f6f78;margin:-14px 0 6px}
+  .foot{font-size:13px;color:#51656b;margin-top:6px}
+</style></head><body><div class="wrap">
+<h1>National Parks Conservation and Permit System - data pipeline</h1>
+<p class="sub">ISHIMWE HAKORIMANA Kellia | 20252IMA073 | Group B | PDB B_20252IMA073_KELLIA_NPC_DB | raw data to final results</p>
+
+<div class="row">
+  <div class="box"><span class="ph">1 - Phase 0, II</span><h3>Data source</h3><ul>
+    <li>NISR Statistical Yearbook 2025, Table 9.1 (RDB data): 20 annual rows, 2005-2024</li>
+    <li>GBIF EOD eBird, Rwanda: 900 records, CC BY 4.0, 346,170 available</li>
+    <li>Raw files: <b>data/raw/</b>; card: data/dataset_card.md</li></ul></div>
+  <div class="arrow">&#10140;</div>
+  <div class="box"><span class="ph">2 - Phase II</span><h3>Quality check and design</h3><ul>
+    <li>Counted in dataset card: 0 duplicates, 15 missing species, 63 genus mismatches, empty uncertainty column</li>
+    <li>UNF &rarr; 1NF &rarr; 2NF &rarr; 3NF</li>
+    <li>ERD (docs/design/erd.png) and data dictionary</li></ul></div>
+  <div class="arrow">&#10140;</div>
+  <div class="box"><span class="ph">3 - Phase III</span><h3>Database</h3><ul>
+    <li>PDB B_20252IMA073_KELLIA_NPC_DB</li>
+    <li>Admin user KELLIA_ADMIN</li>
+    <li>Data and index tablespaces (NPC_DATA / NPC_IDX), temp, archive log mode</li>
+    <li>EM Express checked</li></ul></div>
+  <div class="arrow">&#10140;</div>
+  <div class="box"><span class="ph">4 - Phase IV</span><h3>Cleaning and loading</h3><ul>
+    <li>SQL*Loader into text-only staging tables</li>
+    <li>06_clean.sql: convert, trim, validate</li>
+    <li>07_load_tables.sql: 60 park/year rows, 900 occurrences</li>
+    <li>Constraints, indexes, views, tests</li></ul></div>
+</div>
+
+<div class="down">&#11015;</div>
+
+<div class="row">
+  <div class="box"><span class="ph">5 - Phase V</span><h3>Business logic (PL/SQL)</h3><ul>
+    <li>Procedures: submit, review, record payment, verify entry</li>
+    <li>Functions: remaining capacity, permit fee, eligibility, payment status</li>
+    <li>Package NPC_ANALYTICS_PKG, cursors, window-function analyses</li></ul></div>
+  <div class="arrow">&#10140;</div>
+  <div class="box sec"><span class="ph">6 - Phase VI</span><h3>Rules, security and auditing</h3><ul>
+    <li>Triggers deny DML on weekdays and holidays</li>
+    <li>Every attempt written to NPC_PHASE6_AUDIT_LOG (user, date, table, operation, ALLOWED / DENIED)</li>
+    <li>Roles, least privilege, bind variables vs SQL injection</li></ul></div>
+  <div class="arrow">&#10140;</div>
+  <div class="box inn"><span class="ph">7 - Phase VII</span><h3>Innovation: Power BI</h3><ul>
+    <li>Power BI Desktop connects to the Oracle PDB using the Oracle Database connector</li>
+    <li>Reads curated reporting views and the audit log with a read-only account</li>
+    <li>Shows permit status, capacity, annual visits and audit activity</li>
+    <li>PL/SQL procedures and triggers continue to enforce write rules</li></ul></div>
+  <div class="arrow">&#10140;</div>
+  <div class="box out"><span class="ph">8 - Phase VII</span><h3>Final results</h3><ul>
+    <li>Dashboard: key figures, applications by status, capacity</li>
+    <li>Applications, permits and payments report</li>
+    <li>Audit Monitor: denied attempts per user per day</li>
+    <li>Interactive filters and measures backed by Oracle data</li></ul></div>
+</div>
+<div class="foot">Flow: raw CSV/API &rarr; staging &rarr; cleaned 3NF tables &rarr; PL/SQL procedures/functions &rarr; triggers + audit log &rarr; read-only Power BI dashboard &rarr; management decisions.</div>
+</div></body></html>

@@ -1,0 +1,80 @@
+PHASE6_TEST_CLOCK=NON-HOLIDAY WEEKEND                                                                                                                                               
+=== PHASE V TEST FIXTURES CREATED; ALL WILL BE ROLLED BACK ===                                                                                                                      
+PDB_NAME=B_20252IMA073_KELLIA_NPC_DB                                                                                                                                                
+PASS | fn_remaining_capacity initial capacity | expected=50 | actual=50                                                                                                             
+PASS | fn_application_eligible normal group | expected=Y | actual=Y                                                                                                                 
+PASS | fn_application_eligible exact maximum group | expected=Y | actual=Y                                                                                                          
+PASS | fn_remaining_capacity null input | expected=-20501 | actual=-20501                                                                                                           
+PASS | fn_remaining_capacity missing capacity slot | expected=-20502 | actual=-20502                                                                                                
+PASS | fn_permit_fee active type | expected=25 | actual=25                                                                                                                          
+PASS | fn_permit_fee zero-fee boundary | expected=0 | actual=0                                                                                                                      
+PASS | fn_permit_fee inactive type | expected=-20512 | actual=-20512                                                                                                                
+PASS | fn_permit_fee missing type | expected=-20512 | actual=-20512                                                                                                                 
+PASS | fn_application_eligible group below minimum | expected=-20521 | actual=-20521                                                                                                
+PASS | fn_application_eligible unknown park | expected=-20522 | actual=-20522                                                                                                       
+PASS | prc_submit_application normal input | expected=CREATED | actual=CREATED                                                                                                      
+PASS | prc_submit_application group-size maximum | expected=CREATED | actual=CREATED                                                                                                
+PASS | prc_submit_application invalid group | expected=-20541 | actual=-20541                                                                                                       
+PASS | prc_submit_application past date | expected=-20541 | actual=-20541                                                                                                           
+PASS | prc_submit_application another pending request | expected=CREATED | actual=CREATED                                                                                           
+PASS | prc_review_application approval | expected=PERMIT CREATED | actual=PERMIT CREATED                                                                                            
+PASS | fn_remaining_capacity after approval | expected=49 | actual=49                                                                                                               
+PASS | fn_application_eligible insufficient remaining capacity | expected=N | actual=N                                                                                              
+PASS | fn_remaining_capacity full-slot boundary | expected=0 | actual=0                                                                                                             
+PASS | fn_application_eligible full slot | expected=N | actual=N                                                                                                                    
+Akagera National Park / GENERAL VISIT: max=40, approved=0, remaining=40                                                                                                             
+Akagera National Park / GUIDED EXPERIENCE: max=40, approved=0, remaining=40                                                                                                         
+Nyungwe National Park / GENERAL VISIT: max=40, approved=0, remaining=40                                                                                                             
+Nyungwe National Park / GUIDED EXPERIENCE: max=40, approved=0, remaining=40                                                                                                         
+P5 TEST PARK DB7FC56904BF44FFAB186AC9 / P5 TEST TYPE DB7FC56904BF44FFAB186AC9: max=1, approved=1, remaining=0                                                                       
+Volcanoes National Park / GENERAL VISIT: max=40, approved=0, remaining=40                                                                                                           
+Volcanoes National Park / GUIDED EXPERIENCE: max=40, approved=0, remaining=40                                                                                                       
+PASS | npc_analytics_pkg.report_capacity full-slot boundary | expected=REPORT COMPLETED | actual=REPORT COMPLETED                                                                   
+PASS | prc_submit_application insufficient capacity | expected=-20542 | actual=-20542                                                                                               
+PASS | prc_review_application full capacity | expected=-20554 | actual=-20554                                                                                                       
+PASS | prc_review_application rejection | expected=REJECTED | actual=REJECTED                                                                                                       
+PASS | prc_review_application repeated review | expected=-20553 | actual=-20553                                                                                                     
+PASS | prc_review_application invalid decision | expected=-20551 | actual=-20551                                                                                                    
+PASS | prc_review_application missing application | expected=-20552 | actual=-20552                                                                                                 
+PASS | prc_review_application second approval | expected=PERMIT CREATED | actual=PERMIT CREATED                                                                                     
+PASS | fn_payment_status pending payment | expected=PENDING | actual=PENDING                                                                                                        
+PASS | prc_verify_entry unpaid permit | expected=-20574 | actual=-20574                                                                                                             
+PASS | prc_record_payment paid | expected=PAID|P5-DB7FC56904BF44FFAB186AC9-PAID | actual=PAID|P5-DB7FC56904BF44FFAB186AC9-PAID                                                      
+PASS | fn_payment_status paid payment | expected=PAID | actual=PAID                                                                                                                 
+PASS | prc_verify_entry valid permit | expected=ENTRY CREATED | actual=ENTRY CREATED                                                                                                
+PASS | prc_verify_entry duplicate entry | expected=-20575 | actual=-20575                                                                                                           
+PASS | prc_record_payment duplicate reference | expected=-20563 | actual=-20563                                                                                                     
+PASS | prc_record_payment failed result | expected=FAILED|P5-DB7FC56904BF44FFAB186AC9-FAILED | actual=FAILED|P5-DB7FC56904BF44FFAB186AC9-FAILED                                     
+PASS | fn_payment_status failed payment | expected=FAILED | actual=FAILED                                                                                                           
+PASS | prc_record_payment terminal transition | expected=-20561 | actual=-20561                                                                                                     
+PASS | fn_payment_status missing permit | expected=-20532 | actual=-20532                                                                                                           
+PASS | fn_payment_status blank code | expected=-20531 | actual=-20531                                                                                                               
+PASS | prc_record_payment unsupported state | expected=-20561 | actual=-20561                                                                                                       
+PASS | prc_record_payment blank state | expected=-20561 | actual=-20561                                                                                                             
+PASS | prc_record_payment missing permit payment | expected=-20562 | actual=-20562                                                                                                  
+PASS | prc_verify_entry missing permit | expected=-20572 | actual=-20572                                                                                                            
+PASS | prc_verify_entry blank code | expected=-20571 | actual=-20571                                                                                                                
+PASS | prc_verify_entry wrong-day permit | expected=-20573 | actual=-20573                                                                                                          
+PASS | npc_analytics_pkg.annual_visit_total | expected=529992 | actual=529992                                                                                                       
+PASS | npc_analytics_pkg.annual_visit_total single-year boundary | expected=10495 | actual=10495                                                                                    
+PASS | npc_analytics_pkg.annual_visit_total reversed range | expected=-20581 | actual=-20581                                                                                        
+PASS | npc_analytics_pkg.annual_visit_total missing park | expected=-20581 | actual=-20581                                                                                          
+Akagera National Park / GENERAL VISIT: max=40, approved=0, remaining=40                                                                                                             
+Akagera National Park / GUIDED EXPERIENCE: max=40, approved=0, remaining=40                                                                                                         
+Nyungwe National Park / GENERAL VISIT: max=40, approved=0, remaining=40                                                                                                             
+Nyungwe National Park / GUIDED EXPERIENCE: max=40, approved=0, remaining=40                                                                                                         
+P5 TEST PARK DB7FC56904BF44FFAB186AC9 / P5 TEST TYPE DB7FC56904BF44FFAB186AC9: max=50, approved=2, remaining=48                                                                     
+Volcanoes National Park / GENERAL VISIT: max=40, approved=0, remaining=40                                                                                                           
+Volcanoes National Park / GUIDED EXPERIENCE: max=40, approved=0, remaining=40                                                                                                       
+PASS | npc_analytics_pkg.report_capacity bulk cursor | expected=REPORT COMPLETED | actual=REPORT COMPLETED                                                                          
+PASS | npc_analytics_pkg.report_capacity null date | expected=-20582 | actual=-20582                                                                                                
+PASS | npc_analytics_pkg.report_capacity no slots | expected=-20583 | actual=-20583                                                                                                 
+PASS | prc_review_application partial-failure rollback | expected=-20555 | actual=-20555                                                                                            
+PASS | transaction unchanged after partial failure | expected=PENDING|1|0 | actual=PENDING|1|0                                                                                      
+=== PHASE V TEST SUMMARY ===                                                                                                                                                        
+TEST_CASES=56                                                                                                                                                                       
+FAILURES=0                                                                                                                                                                          
+ROLLBACK=PASS; all Phase V test fixtures removed.                                                                                                                                   
+
+PL/SQL procedure successfully completed.
+

@@ -1,0 +1,29 @@
+Phase IV revised schema — clean Oracle 21c build, 2026-12-11
+Test PDB: NPC_P4_TEST_B8756235 (new PDB; live project PDB unchanged)
+
+The repository installer ran from the project root. Both SQL*Loader controls
+ran, followed by 06_clean.sql, 07_load_tables.sql, 03_indexes.sql,
+08_constraint_tests.sql, 09_cascade_tests.sql, 10_validation.sql,
+11_index_plan_evidence.sql and queries/phase4_test_queries.sql.
+
+Results excerpted from the successful run:
+  Invalid schema objects after install: none.
+  NISR: 20 Rows successfully loaded; 0 Rows not loaded due to data errors.
+  GBIF: 900 Rows successfully loaded; 0 Rows not loaded due to data errors.
+  Target counts: 60 NISR park-year rows and 900 GBIF occurrences.
+  PASS PK duplicate rejected (ORA-00001)
+  PASS UQ duplicate rejected (ORA-00001)
+  PASS CHECK invalid value rejected (ORA-02290)
+  PASS NOT NULL missing value rejected (ORA-01400)
+  PASS FK missing parent rejected (ORA-02291)
+  PASS WITH READ ONLY view rejected DML (ORA-42399)
+  PASS DEFAULT status applied: ACTIVE
+  PASS ON DELETE CASCADE: park capacity rows after parent delete=0
+  PASS ON DELETE SET NULL: occurrence retained with LOCATION_ID=NULL.
+  PASS NO ACTION: parent delete rejected while annual history exists (ORA-02292)
+  PASS: TAXON has no legacy classification columns and each staged GBIF record links to its expected taxon.
+  PASS: 60 NISR park-year rows, at least 500 GBIF records, all constraints ENABLED/VALIDATED, every FK indexed in NPC_IDX, all Phase IV views present, and no core-table orphans.
+  TABLE ACCESS FULL: OCCURRENCE
+  INDEX RANGE SCAN: IDX_OCCURRENCE_TAXON_DATE
+  PHASE IV CLEAN BUILD COMPLETE
+  Exit code: 0

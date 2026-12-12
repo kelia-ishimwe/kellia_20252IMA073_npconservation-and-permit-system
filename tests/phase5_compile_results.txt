@@ -1,0 +1,33 @@
+=== CONNECTED PDB ===
+
+PDB_NAME                                                                                                                                                                            
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+B_20252IMA073_KELLIA_NPC_DB                                                                                                                                                         
+
+=== EXPECTED PHASE V OBJECT STATUS ===
+
+OBJECT_NAME                                                                                                                      OBJECT_TYPE             STATUS                     
+-------------------------------------------------------------------------------------------------------------------------------- ----------------------- -------                    
+FN_APPLICATION_ELIGIBLE                                                                                                          FUNCTION                VALID                      
+FN_PAYMENT_STATUS                                                                                                                FUNCTION                VALID                      
+FN_PERMIT_FEE                                                                                                                    FUNCTION                VALID                      
+FN_REMAINING_CAPACITY                                                                                                            FUNCTION                VALID                      
+NPC_ANALYTICS_PKG                                                                                                                PACKAGE                 VALID                      
+NPC_ANALYTICS_PKG                                                                                                                PACKAGE BODY            VALID                      
+PRC_RECORD_PAYMENT                                                                                                               PROCEDURE               VALID                      
+PRC_REVIEW_APPLICATION                                                                                                           PROCEDURE               VALID                      
+PRC_SUBMIT_APPLICATION                                                                                                           PROCEDURE               VALID                      
+PRC_VERIFY_ENTRY                                                                                                                 PROCEDURE               VALID                      
+
+10 rows selected.
+
+=== COMPILATION ERRORS ===
+
+no rows selected
+
+VALID_PHASE_V_OBJECTS=10 (expected 10)                                                                                                                                              
+PHASE_V_COMPILE_ERRORS=0 (expected 0)                                                                                                                                               
+PHASE V COMPILE CHECK: PASS                                                                                                                                                         
+
+PL/SQL procedure successfully completed.
+

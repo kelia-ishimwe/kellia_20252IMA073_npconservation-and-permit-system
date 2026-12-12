@@ -1,0 +1,31 @@
+=== CONNECTED PDB AND UPCOMING MONTH HOLIDAYS ===
+
+PDB_NAME                                                                                                                                                        
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+B_20252IMA073_KELLIA_NPC_DB                                                                                                                                     
+
+
+HOLIDAY_D                                                                                                                                                       
+---------                                                                                                                                                       
+HOLIDAY_NAME                                                                                                                                                    
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+JURISDICTION                                                                                                                                                    
+--------------------------------------------------------------------------------                                                                                
+SOURCE_REFERENCE                                                                                                                                                
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+01-JAN-27                                                                                                                                                       
+New Year's Day                                                                                                                                                  
+Rwanda                                                                                                                                                          
+Timeanddate Rwanda 2027 and Office Holidays Rwanda 2027; accessed 2026-12-07                                                                                    
+                                                                                                                                                                
+02-JAN-27                                                                                                                                                       
+Day After New Year's Day                                                                                                                                        
+Rwanda                                                                                                                                                          
+Timeanddate Rwanda 2027 and Office Holidays Rwanda 2027; accessed 2026-12-07                                                                                    
+                                                                                                                                                                
+04-JAN-27                                                                                                                                                       
+Day After New Year's Day (observed)                                                                                                                             
+Rwanda                                                                                                                                                          
+Timeanddate Rwanda 2027 and Office Holidays Rwanda 2027; accessed 2026-12-07                                                                                    
+                                                                                                                                                                
+

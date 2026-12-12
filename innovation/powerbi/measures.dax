@@ -1,0 +1,40 @@
+// Starter DAX measures for the Oracle-connected Power BI semantic model.
+// Load the corresponding Oracle views listed in README.md before adding these.
+
+Total Applications = MAX('VW_DASHBOARD_SUMMARY'[TOTAL_APPLICATIONS])
+
+Pending Applications = MAX('VW_DASHBOARD_SUMMARY'[PENDING_APPLICATIONS])
+
+Active Permits = MAX('VW_DASHBOARD_SUMMARY'[ACTIVE_PERMITS])
+
+Paid Demo Payments = MAX('VW_DASHBOARD_SUMMARY'[PAID_DEMO_PAYMENTS])
+
+Open Conservation Records = MAX('VW_DASHBOARD_SUMMARY'[OPEN_CONSERVATION_RECORDS])
+
+Application Count = SUM('VW_POWERBI_APPLICATION_SUMMARY'[APPLICATION_COUNT])
+
+Application Group Size = SUM('VW_POWERBI_APPLICATION_SUMMARY'[VISITOR_COUNT])
+
+Capacity Limit = SUM('VW_CAPACITY_USAGE'[MAX_VISITORS])
+
+Approved Visitors = SUM('VW_CAPACITY_USAGE'[APPROVED_VISITORS])
+
+Remaining Capacity = SUM('VW_CAPACITY_USAGE'[REMAINING_VISITORS])
+
+Capacity Utilization = DIVIDE([Approved Visitors], [Capacity Limit], 0)
+
+Annual Park Visits = SUM('VW_ANNUAL_VISIT_SUMMARY'[ANNUAL_VISITORS])
+
+Occurrence Records = COUNTROWS('VW_OCCURRENCE_CATALOG')
+
+Denied DML Attempts =
+CALCULATE(
+    COUNTROWS('NPC_PHASE6_AUDIT_LOG'),
+    'NPC_PHASE6_AUDIT_LOG'[RESULT] = "DENIED"
+)
+
+Allowed DML Attempts =
+CALCULATE(
+    COUNTROWS('NPC_PHASE6_AUDIT_LOG'),
+    'NPC_PHASE6_AUDIT_LOG'[RESULT] = "ALLOWED"
+)

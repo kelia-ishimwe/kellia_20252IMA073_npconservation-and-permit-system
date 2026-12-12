@@ -1,0 +1,21 @@
+=== CONNECTED PDB ===
+
+PDB_NAME                                                                                                                                                                                                
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+B_20252IMA073_KELLIA_NPC_DB                                                                                                                                                                             
+
+PASS | open_capacity_window normal, 3 days | expected=18 | actual=18                                                                                                                                    
+PASS | rows really inserted | expected=558 | actual=558                                                                                                                                                 
+PASS | open_capacity_window repeated call | expected=0 | actual=0                                                                                                                                       
+PASS | open_capacity_window 1 day (lower boundary) | expected=6 | actual=6                                                                                                                              
+PASS | invalid zero days | expected=-20584 | actual=-20584                                                                                                                                              
+PASS | invalid 367 days | expected=-20584 | actual=-20584                                                                                                                                               
+PASS | invalid zero visitors | expected=-20584 | actual=-20584                                                                                                                                          
+PASS | invalid NULL date | expected=-20584 | actual=-20584                                                                                                                                              
+PASS | oversized limit rejected | expected=ERROR | actual=ERROR                                                                                                                                         
+PASS | failed call leaves row count unchanged | expected=564 | actual=564                                                                                                                               
+FAILURES=0                                                                                                                                                                                              
+ROLLBACK=PASS; test rows removed; final PARK_CAPACITY rows=540                                                                                                                                          
+
+PL/SQL procedure successfully completed.
+

@@ -1,0 +1,274 @@
+=== CONNECTED PDB ===
+
+PDB_NAME                                                                                                                                                                            
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+B_20252IMA073_KELLIA_NPC_DB                                                                                                                                                         
+
+=== YEAR-OVER-YEAR CHANGE BY PARK ===
+
+PARK_NAME                                                                                            VISIT_YEAR ANNUAL_VISITORS PREVIOUS_YEAR_VISITORS CHANGE_FROM_PREVIOUS_YEAR    
+---------------------------------------------------------------------------------------------------- ---------- --------------- ---------------------- -------------------------    
+Akagera National Park                                                                                      2005           11239                                                     
+Akagera National Park                                                                                      2006           13720                  11239                      2481    
+Akagera National Park                                                                                      2007           16323                  13720                      2603    
+Akagera National Park                                                                                      2008           18490                  16323                      2167    
+Akagera National Park                                                                                      2009           14890                  18490                     -3600    
+Akagera National Park                                                                                      2010           16180                  14890                      1290    
+Akagera National Park                                                                                      2011           22457                  16180                      6277    
+Akagera National Park                                                                                      2012           25200                  22457                      2743    
+Akagera National Park                                                                                      2013           29687                  25200                      4487    
+Akagera National Park                                                                                      2014           30846                  29687                      1159    
+Akagera National Park                                                                                      2015           36862                  30846                      6016    
+Akagera National Park                                                                                      2016           41797                  36862                      4935    
+Akagera National Park                                                                                      2017           44054                  41797                      2257    
+Akagera National Park                                                                                      2018           51724                  44054                      7670    
+Akagera National Park                                                                                      2019           58385                  51724                      6661    
+Akagera National Park                                                                                      2020           19761                  58385                    -38624    
+Akagera National Park                                                                                      2021           25984                  19761                      6223    
+Akagera National Park                                                                                      2022           50971                  25984                     24987    
+Akagera National Park                                                                                      2023           63341                  50971                     12370    
+Akagera National Park                                                                                      2024           67661                  63341                      4320    
+Nyungwe National Park                                                                                      2005            2386                                                     
+Nyungwe National Park                                                                                      2006            3088                   2386                       702    
+Nyungwe National Park                                                                                      2007            3981                   3088                       893    
+Nyungwe National Park                                                                                      2008            4810                   3981                       829    
+Nyungwe National Park                                                                                      2009            4695                   4810                      -115    
+Nyungwe National Park                                                                                      2010            5755                   4695                      1060    
+Nyungwe National Park                                                                                      2011            8274                   5755                      2519    
+Nyungwe National Park                                                                                      2012            7621                   8274                      -653    
+Nyungwe National Park                                                                                      2013            6902                   7621                      -719    
+Nyungwe National Park                                                                                      2014            9140                   6902                      2238    
+Nyungwe National Park                                                                                      2015            8817                   9140                      -323    
+Nyungwe National Park                                                                                      2016           13644                   8817                      4827    
+Nyungwe National Park                                                                                      2017           14415                  13644                       771    
+Nyungwe National Park                                                                                      2018           16086                  14415                      1671    
+Nyungwe National Park                                                                                      2019           17863                  16086                      1777    
+Nyungwe National Park                                                                                      2020            5405                  17863                    -12458    
+Nyungwe National Park                                                                                      2021            9840                   5405                      4435    
+Nyungwe National Park                                                                                      2022           22435                   9840                     12595    
+Nyungwe National Park                                                                                      2023           24726                  22435                      2291    
+Nyungwe National Park                                                                                      2024           29667                  24726                      4941    
+Volcanoes National Park                                                                                    2005           10495                                                     
+Volcanoes National Park                                                                                    2006           14008                  10495                      3513    
+Volcanoes National Park                                                                                    2007           18001                  14008                      3993    
+Volcanoes National Park                                                                                    2008           19783                  18001                      1782    
+Volcanoes National Park                                                                                    2009           18865                  19783                      -918    
+Volcanoes National Park                                                                                    2010           23372                  18865                      4507    
+Volcanoes National Park                                                                                    2011           26821                  23372                      3449    
+Volcanoes National Park                                                                                    2012           28483                  26821                      1662    
+Volcanoes National Park                                                                                    2013           25199                  28483                     -3284    
+Volcanoes National Park                                                                                    2014           27885                  25199                      2686    
+Volcanoes National Park                                                                                    2015           27111                  27885                      -774    
+Volcanoes National Park                                                                                    2016           32743                  27111                      5632    
+Volcanoes National Park                                                                                    2017           35567                  32743                      2824    
+Volcanoes National Park                                                                                    2018           30868                  35567                     -4699    
+Volcanoes National Park                                                                                    2019           34888                  30868                      4020    
+Volcanoes National Park                                                                                    2020           10853                  34888                    -24035    
+Volcanoes National Park                                                                                    2021            9481                  10853                     -1372    
+Volcanoes National Park                                                                                    2022           34570                   9481                     25089    
+Volcanoes National Park                                                                                    2023           47802                  34570                     13232    
+Volcanoes National Park                                                                                    2024           53197                  47802                      5395    
+
+60 rows selected.
+
+=== PARK VISITATION RANK WITHIN EACH YEAR ===
+
+VISIT_YEAR PARK_NAME                                                                                            ANNUAL_VISITORS VISITATION_RANK                                     
+---------- ---------------------------------------------------------------------------------------------------- --------------- ---------------                                     
+      2005 Akagera National Park                                                                                          11239               1                                     
+      2005 Volcanoes National Park                                                                                        10495               2                                     
+      2005 Nyungwe National Park                                                                                           2386               3                                     
+      2006 Volcanoes National Park                                                                                        14008               1                                     
+      2006 Akagera National Park                                                                                          13720               2                                     
+      2006 Nyungwe National Park                                                                                           3088               3                                     
+      2007 Volcanoes National Park                                                                                        18001               1                                     
+      2007 Akagera National Park                                                                                          16323               2                                     
+      2007 Nyungwe National Park                                                                                           3981               3                                     
+      2008 Volcanoes National Park                                                                                        19783               1                                     
+      2008 Akagera National Park                                                                                          18490               2                                     
+      2008 Nyungwe National Park                                                                                           4810               3                                     
+      2009 Volcanoes National Park                                                                                        18865               1                                     
+      2009 Akagera National Park                                                                                          14890               2                                     
+      2009 Nyungwe National Park                                                                                           4695               3                                     
+      2010 Volcanoes National Park                                                                                        23372               1                                     
+      2010 Akagera National Park                                                                                          16180               2                                     
+      2010 Nyungwe National Park                                                                                           5755               3                                     
+      2011 Volcanoes National Park                                                                                        26821               1                                     
+      2011 Akagera National Park                                                                                          22457               2                                     
+      2011 Nyungwe National Park                                                                                           8274               3                                     
+      2012 Volcanoes National Park                                                                                        28483               1                                     
+      2012 Akagera National Park                                                                                          25200               2                                     
+      2012 Nyungwe National Park                                                                                           7621               3                                     
+      2013 Akagera National Park                                                                                          29687               1                                     
+      2013 Volcanoes National Park                                                                                        25199               2                                     
+      2013 Nyungwe National Park                                                                                           6902               3                                     
+      2014 Akagera National Park                                                                                          30846               1                                     
+      2014 Volcanoes National Park                                                                                        27885               2                                     
+      2014 Nyungwe National Park                                                                                           9140               3                                     
+      2015 Akagera National Park                                                                                          36862               1                                     
+      2015 Volcanoes National Park                                                                                        27111               2                                     
+      2015 Nyungwe National Park                                                                                           8817               3                                     
+      2016 Akagera National Park                                                                                          41797               1                                     
+      2016 Volcanoes National Park                                                                                        32743               2                                     
+      2016 Nyungwe National Park                                                                                          13644               3                                     
+      2017 Akagera National Park                                                                                          44054               1                                     
+      2017 Volcanoes National Park                                                                                        35567               2                                     
+      2017 Nyungwe National Park                                                                                          14415               3                                     
+      2018 Akagera National Park                                                                                          51724               1                                     
+      2018 Volcanoes National Park                                                                                        30868               2                                     
+      2018 Nyungwe National Park                                                                                          16086               3                                     
+      2019 Akagera National Park                                                                                          58385               1                                     
+      2019 Volcanoes National Park                                                                                        34888               2                                     
+      2019 Nyungwe National Park                                                                                          17863               3                                     
+      2020 Akagera National Park                                                                                          19761               1                                     
+      2020 Volcanoes National Park                                                                                        10853               2                                     
+      2020 Nyungwe National Park                                                                                           5405               3                                     
+      2021 Akagera National Park                                                                                          25984               1                                     
+      2021 Nyungwe National Park                                                                                           9840               2                                     
+      2021 Volcanoes National Park                                                                                         9481               3                                     
+      2022 Akagera National Park                                                                                          50971               1                                     
+      2022 Volcanoes National Park                                                                                        34570               2                                     
+      2022 Nyungwe National Park                                                                                          22435               3                                     
+      2023 Akagera National Park                                                                                          63341               1                                     
+      2023 Volcanoes National Park                                                                                        47802               2                                     
+      2023 Nyungwe National Park                                                                                          24726               3                                     
+      2024 Akagera National Park                                                                                          67661               1                                     
+      2024 Volcanoes National Park                                                                                        53197               2                                     
+      2024 Nyungwe National Park                                                                                          29667               3                                     
+
+60 rows selected.
+
+=== CUMULATIVE VISITS BY PARK ===
+
+PARK_NAME                                                                                            VISIT_YEAR ANNUAL_VISITORS CUMULATIVE_VISITORS                                 
+---------------------------------------------------------------------------------------------------- ---------- --------------- -------------------                                 
+Akagera National Park                                                                                      2005           11239               11239                                 
+Akagera National Park                                                                                      2006           13720               24959                                 
+Akagera National Park                                                                                      2007           16323               41282                                 
+Akagera National Park                                                                                      2008           18490               59772                                 
+Akagera National Park                                                                                      2009           14890               74662                                 
+Akagera National Park                                                                                      2010           16180               90842                                 
+Akagera National Park                                                                                      2011           22457              113299                                 
+Akagera National Park                                                                                      2012           25200              138499                                 
+Akagera National Park                                                                                      2013           29687              168186                                 
+Akagera National Park                                                                                      2014           30846              199032                                 
+Akagera National Park                                                                                      2015           36862              235894                                 
+Akagera National Park                                                                                      2016           41797              277691                                 
+Akagera National Park                                                                                      2017           44054              321745                                 
+Akagera National Park                                                                                      2018           51724              373469                                 
+Akagera National Park                                                                                      2019           58385              431854                                 
+Akagera National Park                                                                                      2020           19761              451615                                 
+Akagera National Park                                                                                      2021           25984              477599                                 
+Akagera National Park                                                                                      2022           50971              528570                                 
+Akagera National Park                                                                                      2023           63341              591911                                 
+Akagera National Park                                                                                      2024           67661              659572                                 
+Nyungwe National Park                                                                                      2005            2386                2386                                 
+Nyungwe National Park                                                                                      2006            3088                5474                                 
+Nyungwe National Park                                                                                      2007            3981                9455                                 
+Nyungwe National Park                                                                                      2008            4810               14265                                 
+Nyungwe National Park                                                                                      2009            4695               18960                                 
+Nyungwe National Park                                                                                      2010            5755               24715                                 
+Nyungwe National Park                                                                                      2011            8274               32989                                 
+Nyungwe National Park                                                                                      2012            7621               40610                                 
+Nyungwe National Park                                                                                      2013            6902               47512                                 
+Nyungwe National Park                                                                                      2014            9140               56652                                 
+Nyungwe National Park                                                                                      2015            8817               65469                                 
+Nyungwe National Park                                                                                      2016           13644               79113                                 
+Nyungwe National Park                                                                                      2017           14415               93528                                 
+Nyungwe National Park                                                                                      2018           16086              109614                                 
+Nyungwe National Park                                                                                      2019           17863              127477                                 
+Nyungwe National Park                                                                                      2020            5405              132882                                 
+Nyungwe National Park                                                                                      2021            9840              142722                                 
+Nyungwe National Park                                                                                      2022           22435              165157                                 
+Nyungwe National Park                                                                                      2023           24726              189883                                 
+Nyungwe National Park                                                                                      2024           29667              219550                                 
+Volcanoes National Park                                                                                    2005           10495               10495                                 
+Volcanoes National Park                                                                                    2006           14008               24503                                 
+Volcanoes National Park                                                                                    2007           18001               42504                                 
+Volcanoes National Park                                                                                    2008           19783               62287                                 
+Volcanoes National Park                                                                                    2009           18865               81152                                 
+Volcanoes National Park                                                                                    2010           23372              104524                                 
+Volcanoes National Park                                                                                    2011           26821              131345                                 
+Volcanoes National Park                                                                                    2012           28483              159828                                 
+Volcanoes National Park                                                                                    2013           25199              185027                                 
+Volcanoes National Park                                                                                    2014           27885              212912                                 
+Volcanoes National Park                                                                                    2015           27111              240023                                 
+Volcanoes National Park                                                                                    2016           32743              272766                                 
+Volcanoes National Park                                                                                    2017           35567              308333                                 
+Volcanoes National Park                                                                                    2018           30868              339201                                 
+Volcanoes National Park                                                                                    2019           34888              374089                                 
+Volcanoes National Park                                                                                    2020           10853              384942                                 
+Volcanoes National Park                                                                                    2021            9481              394423                                 
+Volcanoes National Park                                                                                    2022           34570              428993                                 
+Volcanoes National Park                                                                                    2023           47802              476795                                 
+Volcanoes National Park                                                                                    2024           53197              529992                                 
+
+60 rows selected.
+
+=== ROLLING THREE-REPORTED-YEAR AVERAGE ===
+
+PARK_NAME                                                                                            VISIT_YEAR ANNUAL_VISITORS ROLLING_THREE_YEAR_AVERAGE                          
+---------------------------------------------------------------------------------------------------- ---------- --------------- --------------------------                          
+Akagera National Park                                                                                      2005           11239                      11239                          
+Akagera National Park                                                                                      2006           13720                    12479.5                          
+Akagera National Park                                                                                      2007           16323                   13760.67                          
+Akagera National Park                                                                                      2008           18490                   16177.67                          
+Akagera National Park                                                                                      2009           14890                   16567.67                          
+Akagera National Park                                                                                      2010           16180                      16520                          
+Akagera National Park                                                                                      2011           22457                   17842.33                          
+Akagera National Park                                                                                      2012           25200                      21279                          
+Akagera National Park                                                                                      2013           29687                   25781.33                          
+Akagera National Park                                                                                      2014           30846                   28577.67                          
+Akagera National Park                                                                                      2015           36862                      32465                          
+Akagera National Park                                                                                      2016           41797                   36501.67                          
+Akagera National Park                                                                                      2017           44054                   40904.33                          
+Akagera National Park                                                                                      2018           51724                   45858.33                          
+Akagera National Park                                                                                      2019           58385                   51387.67                          
+Akagera National Park                                                                                      2020           19761                      43290                          
+Akagera National Park                                                                                      2021           25984                      34710                          
+Akagera National Park                                                                                      2022           50971                   32238.67                          
+Akagera National Park                                                                                      2023           63341                   46765.33                          
+Akagera National Park                                                                                      2024           67661                   60657.67                          
+Nyungwe National Park                                                                                      2005            2386                       2386                          
+Nyungwe National Park                                                                                      2006            3088                       2737                          
+Nyungwe National Park                                                                                      2007            3981                    3151.67                          
+Nyungwe National Park                                                                                      2008            4810                    3959.67                          
+Nyungwe National Park                                                                                      2009            4695                    4495.33                          
+Nyungwe National Park                                                                                      2010            5755                    5086.67                          
+Nyungwe National Park                                                                                      2011            8274                    6241.33                          
+Nyungwe National Park                                                                                      2012            7621                    7216.67                          
+Nyungwe National Park                                                                                      2013            6902                       7599                          
+Nyungwe National Park                                                                                      2014            9140                    7887.67                          
+Nyungwe National Park                                                                                      2015            8817                    8286.33                          
+Nyungwe National Park                                                                                      2016           13644                   10533.67                          
+Nyungwe National Park                                                                                      2017           14415                      12292                          
+Nyungwe National Park                                                                                      2018           16086                      14715                          
+Nyungwe National Park                                                                                      2019           17863                   16121.33                          
+Nyungwe National Park                                                                                      2020            5405                      13118                          
+Nyungwe National Park                                                                                      2021            9840                      11036                          
+Nyungwe National Park                                                                                      2022           22435                      12560                          
+Nyungwe National Park                                                                                      2023           24726                   19000.33                          
+Nyungwe National Park                                                                                      2024           29667                   25609.33                          
+Volcanoes National Park                                                                                    2005           10495                      10495                          
+Volcanoes National Park                                                                                    2006           14008                    12251.5                          
+Volcanoes National Park                                                                                    2007           18001                      14168                          
+Volcanoes National Park                                                                                    2008           19783                      17264                          
+Volcanoes National Park                                                                                    2009           18865                      18883                          
+Volcanoes National Park                                                                                    2010           23372                   20673.33                          
+Volcanoes National Park                                                                                    2011           26821                   23019.33                          
+Volcanoes National Park                                                                                    2012           28483                   26225.33                          
+Volcanoes National Park                                                                                    2013           25199                   26834.33                          
+Volcanoes National Park                                                                                    2014           27885                      27189                          
+Volcanoes National Park                                                                                    2015           27111                   26731.67                          
+Volcanoes National Park                                                                                    2016           32743                   29246.33                          
+Volcanoes National Park                                                                                    2017           35567                      31807                          
+Volcanoes National Park                                                                                    2018           30868                   33059.33                          
+Volcanoes National Park                                                                                    2019           34888                   33774.33                          
+Volcanoes National Park                                                                                    2020           10853                   25536.33                          
+Volcanoes National Park                                                                                    2021            9481                   18407.33                          
+Volcanoes National Park                                                                                    2022           34570                   18301.33                          
+Volcanoes National Park                                                                                    2023           47802                   30617.67                          
+Volcanoes National Park                                                                                    2024           53197                   45189.67                          
+
+60 rows selected.
+

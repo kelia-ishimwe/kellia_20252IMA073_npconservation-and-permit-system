@@ -1,0 +1,10 @@
+=== CONNECTED USER AND PDB ===
+
+USERNAME                 PDB_NAME                                                                             
+------------------------ --------------------------------                                                     
+NPC_P6_READONLY_TEST     B_20252IMA073_KELLIA_NPC_DB                                                          
+
+PASS: INSERT blocked with ORA-01031.                                                                          
+
+PL/SQL procedure successfully completed.
+
